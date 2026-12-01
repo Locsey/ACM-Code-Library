@@ -32,6 +32,7 @@ inline void solve() {
     std :: cout << ans << '\n'; 
 }
 
+
 signed main() {
     int t; std :: cin >> t; 
     while(t --) solve(); 
