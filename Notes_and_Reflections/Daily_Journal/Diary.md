@@ -2294,3 +2294,7 @@ $\textbf{2026/11/30 \ \ \ \ Day96 \ \ \ \ Timer : Day10}$
 $\textbf{2026/12/1 \ \ \ Day99 \ \ \ \ Timer : Day 10}$
 
 程设第二次期中考试 30 min AK，望周知。
+
+$\textbf{2026/12/2 \ \ \ Day100 \ \ \ Timer : Day11}$
+
+百天纪念。
