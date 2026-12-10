@@ -17,12 +17,6 @@ typedef std::pair<int, int> pii;
 typedef vector<int> vi;
 typedef vector<ll> vll;
 
-const int M = 1e5 + 5;
-const int INF = 0x3f3f3f3f;
-const int mod = 123456789;
-const ll INFLL = 1e18;
-const db eps = 1e-8;
-
 // ---------- Debug Overloads (C++98) ----------
 template <typename T>
 std::ostream& operator<<(std::ostream& os, const std::vector<T>& v) {
@@ -91,27 +85,16 @@ inline ll qpow(ll a, ll b, ll p) {
     return s;
 }
 
+const int M = 1e5 + 5;
+const int INF = 0x3f3f3f3f;
+const int mod = 998244353;
+const ll INFLL = 1e18;
+const db eps = 1e-8;
+
 namespace Solver {
-    int n, a[M], pw[M]; 
-    inline int add(int x, int y) {return (x += y) >= mod ? x - mod : x;}
+    
     inline void Marionette_() {
-        std :: cin >> n;
-        pw[0] = 1; 
-        for(int i = 1; i <= n; ++i) pw[i] = (ll)pw[i - 1] * 2 % mod; 
-        for(int i = 1; i <= n; ++i) std :: cin >> a[i]; 
-        std :: sort(a + 1, a + n + 1); int ans = 0; 
-        int me = 0, prd = 1; 
-        for(int l = 1, r; l <= n; l = r + 1) {
-            r = l;
-            while(r < n && a[r + 1] == a[r]) ++r; 
-            if(me == a[r]) {
-                int c = 1; 
-                ans = add(ans, prd); 
-                me ++; 
-                prd = (ll)prd * (pw[r - l + 1] - 1) % mod; 
-            }
-        }
-        std :: cout << ans << '\n'; 
+        
     }
 
     inline void mian() {
@@ -126,8 +109,6 @@ int main() {
 //    freopen("in.txt", "r", stdin);
 //    freopen("out.txt", "w", stdout);
     #endif
-    // std::ios::sync_with_stdio(false);
-    // std::cin.tie(nullptr);
     Solver::mian();
     return 0;
 }
