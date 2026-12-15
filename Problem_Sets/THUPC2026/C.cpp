@@ -148,7 +148,8 @@ namespace Solver {
         int mid = t2[p].l + t2[p].r >> 1;
         if(x <= mid) upd2(p << 1, x, v); else upd2(p << 1 | 1, x, v); 
         t2[p].mn = std :: min(t2[p << 1].mn, t2[p << 1 | 1].mn); 
-    }    struct que {
+    }    
+    struct que {
         int op, x; ll y; 
         que(int op = 0, int x = 0, ll y = 0) : op(op), x(x), y(y) {}
     } ;
@@ -163,7 +164,6 @@ namespace Solver {
             if(t[1].mn == -1) {
                 mnp = n + 1, Q2(1), pos = pii(INFLL + 1, 0); 
                 Q2(1, 0, mnp); mnp = pos.se; 
-                // printf("mnp = %d\n", mnp); 
                 ll u = *pq[mnp].begin(); pq[mnp].erase(pq[mnp].begin()); 
                 if((*pq[mnp].begin()) > u) upd2(1, mnp, *pq[mnp].begin()); 
                 ans = std :: max(ans, u), upd(1, mnp, n, 1); 
