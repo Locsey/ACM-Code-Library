@@ -114,7 +114,6 @@ namespace Solver {
             for(int i = 1; i <= n; ++i) rk[i] = nrk[i]; 
             if((lst = rk[sa[n]]) == n) break;
         }
-        for(int i = 1; i <= n; ++i) printf("%d ", sa[i]); 
         for(int i = 1, k = 0; i <= n; ++i) {
             if(k) --k; 
             while(s[i + k] == s[sa[rk[i] - 1] + k]) ++k;
